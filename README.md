@@ -4,6 +4,7 @@
 
 Spotify, arranged like Apple Music.
 
+[![Use: Swift iOS tweak](https://img.shields.io/badge/Use-Swift%20iOS%20tweak-9A4C17?style=for-the-badge&labelColor=24283B&logo=swift&logoColor=white)](Package.swift)
 [![iOS](https://img.shields.io/badge/iOS-17.4%2B-6D4292?style=for-the-badge&labelColor=24283B&logo=apple&logoColor=white)](#requirements)
 [![Spotify](https://img.shields.io/badge/Spotify-9.2.0-176B70?style=for-the-badge&labelColor=24283B&logo=spotify&logoColor=white)](#requirements)
 [![License](https://img.shields.io/badge/License-GPL--3.0-49566D?style=for-the-badge&labelColor=24283B)](LICENSE)
