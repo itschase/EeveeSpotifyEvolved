@@ -4,9 +4,10 @@
 
 Spotify, arranged like Apple Music.
 
-[![iOS](https://img.shields.io/badge/iOS-17.4%2B-000000?style=for-the-badge&logo=ios&logoColor=white)](#requirements)
-[![Spotify](https://img.shields.io/badge/Spotify-9.2.0-1ED760?style=for-the-badge&logo=spotify&logoColor=white)](#requirements)
-[![License](https://img.shields.io/badge/License-GPL--3.0-2C6EDB?style=for-the-badge)](LICENSE)
+[![iOS](https://img.shields.io/badge/iOS-17.4%2B-6D4292?style=for-the-badge&labelColor=24283B&logo=apple&logoColor=white)](#requirements)
+[![Spotify](https://img.shields.io/badge/Spotify-9.2.0-176B70?style=for-the-badge&labelColor=24283B&logo=spotify&logoColor=white)](#requirements)
+[![License](https://img.shields.io/badge/License-GPL--3.0-49566D?style=for-the-badge&labelColor=24283B)](LICENSE)
+[![kofi: buy me a coffee](https://img.shields.io/badge/kofi-buy%20me%20a%20coffee-blue?style=for-the-badge)](https://ko-fi.com/itschase)
 
 [Download](https://github.com/zbzxbg/EeveeSpotifyEvolved/releases) · [Features](#features) · [Install](#install) · [Build](docs/BUILDING.md) · [Credits](#credits)
 
